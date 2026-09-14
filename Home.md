@@ -24,7 +24,7 @@ Maybe you were looking for some particular files or references:
 * [How to make release of Swift Package](https://github.com/pylapp/miso-ios/wiki/11-%E2%80%90-How-to-make-release-of-Swift-Package)
 * [How to make release of Design System Toolbox](https://github.com/pylapp/miso-ios/wiki/12-%E2%80%90-How-to-make-release-of-Design-System-Toolbox)
 * [How to update Xcode and Swift versions](https://github.com/pylapp/miso-ios/wiki/13-%E2%80%90-How-to-udate-Xcode-and-Swift-versions)
-* [How to configure Git for OUDS maintainers](https://github.com/pylapp/miso-ios/wiki/14-%E2%80%90-How-to-configure-Git-for-OUDS-maintainers)
+* [How to configure Git for MISO maintainers](https://github.com/pylapp/miso-ios/wiki/14-%E2%80%90-How-to-configure-Git-for-MISO-maintainers)
 * [GitHub Actions troubleshooting](https://github.com/pylapp/miso-ios/wiki/15-%E2%80%90-GitHub-Actions-troubleshooting)
 
 #### 2 - Architectures 🧱
