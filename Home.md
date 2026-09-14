@@ -27,7 +27,7 @@ Maybe you were looking for some particular files or references:
 * [How to configure Git for OUDS maintainers](https://github.com/pylapp/miso-ios/wiki/14-%E2%80%90-How-to-configure-Git-for-OUDS-maintainers)
 * [GitHub Actions troubleshooting](https://github.com/pylapp/miso-ios/wiki/15-%E2%80%90-GitHub-Actions-troubleshooting)
 
-#### 3 - Architectures 🧱
+#### 2 - Architectures 🧱
 
 > [!NOTE]
 > The following chapters redirect to OUDS wiki
@@ -40,17 +40,17 @@ Maybe you were looking for some particular files or references:
 * [About the tokens](https://github.com/Orange-OpenSource/ouds-ios/wiki/34-%E2%80%90-About-the-tokens)
 * [About the rules for objects](https://github.com/Orange-OpenSource/ouds-ios/wiki/35-%E2%80%90-Rules-about-tokens,-themes,-components-and-modules)
 
-#### 4 - Tests 🧪
+#### 3 - Tests 🧪
 
-* [About tests](https://github.com/pylapp/miso-ios/wiki/40-%E2%80%90-About-tests)
-* [Test the builds](https://github.com/pylapp/miso-ios/wiki/41-%E2%80%90-Test-the-builds)
+* [About tests](https://github.com/pylapp/miso-ios/wiki/30-%E2%80%90-About-tests)
+* [Test the builds](https://github.com/pylapp/miso-ios/wiki/31-%E2%80%90-Test-the-builds)
 
-#### 5 - Other technical topics 📦
+#### 4 - Other technical topics 📦
 
-* [About versions, releases and builds](https://github.com/pylapp/miso-ios/wiki/50-%E2%80%90-About-versions,-releases-and-builds)
-* [About continuous integration and delivery](https://github.com/pylapp/miso-ios/wiki/51-%E2%80%90-About-continuous-integration-and-delivery)
-* [About changelog, release notes and hooks](https://github.com/pylapp/miso-ios/wiki/52-%E2%80%90-About-changelog,-release-notes-and-hooks)
-* [About the documentation](https://github.com/Orange-OpenSource/pylapp/miso-ios/54-%E2%80%90-About-the-documentation)
-* [About Apple magic](https://github.com/Orange-OpenSource/pylapp/miso-ios/53-%E2%80%90-About-Apple-magic)
-* [Extract commits figures](https://github.com/Orange-OpenSource/pylapp/miso-ios/55-%E2%80%90-Extact-commits-figures)
-* [Work with OpenCode](https://github.com/Orange-OpenSource/pylapp/miso-ios/56-%E2%80%90-About-OpenCode)
+* [About versions, releases and builds](https://github.com/pylapp/miso-ios/wiki/40-%E2%80%90-About-versions,-releases-and-builds)
+* [About continuous integration and delivery](https://github.com/pylapp/miso-ios/wiki/41-%E2%80%90-About-continuous-integration-and-delivery)
+* [About changelog, release notes and hooks](https://github.com/pylapp/miso-ios/wiki/42-%E2%80%90-About-changelog,-release-notes-and-hooks)
+* [About the documentation](https://github.com/Orange-OpenSource/pylapp/miso-ios/44-%E2%80%90-About-the-documentation)
+* [About Apple magic](https://github.com/Orange-OpenSource/pylapp/miso-ios/43-%E2%80%90-About-Apple-magic)
+* [Extract commits figures](https://github.com/Orange-OpenSource/pylapp/miso-ios/45-%E2%80%90-Extact-commits-figures)
+* [Work with OpenCode](https://github.com/Orange-OpenSource/pylapp/miso-ios/46-%E2%80%90-About-OpenCode)
