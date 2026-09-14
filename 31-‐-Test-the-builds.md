@@ -1,14 +1,9 @@
-You can test some specific builds.
-
-# TestFlight builds
-
-The _alpha_ (i.e. on-demand manually-triggered builds), _beta_ (i.e. automated nightly builds) and _production_ (i.e. manually-triggered builds) are available on _TestFlight_.
-
-You need to be added in the *TestFlight* dedicated group to get the builds you want (*alpha-team*, *beta-team* or *public-access*).
-
-Only development team can trigger and manage such builds.
-
-Of course, you will need an Apple device like an iPhone or an iPad, with [TestFlight installed on it](https://testflight.apple.com/).
+> [!CAUTION]
+> Because MISO is a fork of OUDS,
+> the design system toolbox app of MISO will be quite the same as the one of OUDS.
+> Thus the MISO design toolbox app won't go to the App Store
+> and maybe won't be available to TestFlight
+> so as to not parasite or be considered as a copycat of the apps by Apple.
 
 # Local builds
 
