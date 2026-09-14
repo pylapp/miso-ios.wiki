@@ -26,6 +26,7 @@ Maybe you were looking for some particular files or references:
 * [How to update Xcode and Swift versions](https://github.com/pylapp/miso-ios/wiki/13-%E2%80%90-How-to-udate-Xcode-and-Swift-versions)
 * [How to configure Git for MISO maintainers](https://github.com/pylapp/miso-ios/wiki/14-%E2%80%90-How-to-configure-Git-for-MISO-maintainers)
 * [GitHub Actions troubleshooting](https://github.com/pylapp/miso-ios/wiki/15-%E2%80%90-GitHub-Actions-troubleshooting)
+* [About Apple magic](https://github.com/pylapp/miso-ios/wiki/16-%E2%80%90-About-Apple-magic)
 
 #### 2 - Architectures 🧱
 
