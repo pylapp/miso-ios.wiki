@@ -61,12 +61,12 @@ When the release is done, change the package dependency of the app and use the s
     - Update the changelog.
 
     ```
-    \## [Unreleased]\(https://github.com/pylapp/miso-ios-design-system-toolbox/compare/P.Q.R...develop)
+    \## [Unreleased]\(https://github.com/pylapp/miso-ios-demo/compare/P.Q.R...develop)
     ```
      to
 
     ```
-     \## [X.Y.Z]\(https://github.com/pylapp/miso-ios-design-system-toolbox/compare/P.Q.R...X.Y.Z) - YYYY-MM-dd
+     \## [X.Y.Z]\(https://github.com/pylapp/miso-ios-demo/compare/P.Q.R...X.Y.Z) - YYYY-MM-dd
     ```
     where P.Q.R is the previous version tag, X.Y.Z the version we are releasing, and YYYY-MM-dd the date.
 
@@ -74,7 +74,7 @@ When the release is done, change the package dependency of the app and use the s
 
 - Check the app points to the suitable tag for MISO iOS dependency (e.g. supposed to be some X.Y.Z exact version) ; if not, fix it
 
-- Update the list of third-party components embeded in the app to keep up-to-date the list of the versions in use ; you must see changed in the *Settings.bundle*
+- Update the list of third-party components embedded in the app to keep up-to-date the list of the versions in use ; you must see changed in the *Settings.bundle*
 
 ```bash
 bundle exec fastlane update_3rd_parties
@@ -118,19 +118,7 @@ In the _merge commit_ message add the changelog, the authors and the details. Th
 > [!NOTE]
 > **Release tags** (i.e. x.y.z) must be done on main branch
 
-- Make the stable build in your internal runner (e.g. in our side GitLab CI or locally if Fastlane used)
-
-- Get the artifacts (app zip, dSYm zip, IPA) when build is done and compress them in an *AppStore.zip* file. You should get previous reelase artifact to copy/paste AppStore screenshots.
-
-- (optional but recommended) Sign the archive with GPG to get the AppStore.zip.asc file
-
-```shell
-gpg --armor --detach-sign AppStore.zip
-# Or if you have several keys, choose the one you need
-# gpg --local-user KEY_ID --armor --detach-sign AppStore.zip
-```
-
-- Go to [GitHub Releases](https://github.com/Orange-OpenSource/ouds-ios-design-system-toolbox/releases).
+- Go to [GitHub Releases](https://github.com/pylapp/miso-ios-demo/releases).
 
 - Click on `Draft a new release`.
 
@@ -153,15 +141,6 @@ gpg --armor --detach-sign AppStore.zip
 
 - Publish the release
 
-> [!NOTE]
-> The internal portal managinng projects for App Store requires to have PNG images without alpha channel.
-> If you make screenshots you may need to remove this transaprency.
-> You can use GIMP for example to remove the alpha channel.
-
-> [!CAUTION]
-> Do your screenshots and get the binaries for the release artifacts BEFORE creating the release.
-> In this project the GitHub immutable release is enabled, so when published it won't be editable (except title and notes).
-
 ## Prepare Next Release
 
 - Create a branch named `prepare-new-release` to prepare the new release for OUDS iOS version U.V.W.
@@ -172,7 +151,7 @@ gpg --armor --detach-sign AppStore.zip
     
     Add a section like:
      ```
-    \## [Unreleased]\(https://github.com/pylapp/miso-ios-design-system-toolbox/compare/X.Y.Z...develop)
+    \## [Unreleased]\(https://github.com/pylapp/miso-ios-demo/compare/X.Y.Z...develop)
     ```
     
     - Update in Xcode the version of DesignToolbox target to U.V.W (the new version you suppose it will be) and increment build number
