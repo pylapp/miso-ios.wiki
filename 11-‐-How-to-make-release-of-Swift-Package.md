@@ -140,10 +140,10 @@ You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds
 The documentation tool in use is [Swift DocC](https://www.swift.org/documentation/docc/) ; we use the [swift-docc-plugin](https://github.com/swiftlang/swift-docc-plugin) to produce documentation from the codebase and generate HTML assets for static websites.
 Of course the doccarchives can be created from Xcode.
 
-To update the online documentation run the script `generateWebDocumentation.sh`. The `swift package generate-documentation` will be called, assets generated, and everything sent to GitHub Pages (if *--usegit* option used).
+To update the online documentation run the script `updateWebDocumentation.sh`. The `swift package generate-documentation` will be called, assets generated, and everything sent to GitHub Pages (if *--usegit* option used).
 
 ```shell
-cd scripts && ./generateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
+cd scripts && ./updateWebDocumentation.sh --libversion=X.Y.Z --usegit --nozip
 ```
 
 Keep in mind everything is stored in _/tmp_ folder with the execution timestamp, thus if you asked for a ZIP archive or want to get the generated files.
