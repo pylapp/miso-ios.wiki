@@ -45,6 +45,10 @@ Maybe you were looking for some particular files or references:
 
 * [Test the builds](https://github.com/pylapp/miso-ios/wiki/31-%E2%80%90-Test-the-builds)
 
+#### 4 - About... 
+
+* [About versions, releases and builds)(https://github.com/pylapp/miso-ios/wiki/40-%E2%80%90-About-versions,-releases-and-builds)
+
 > [!TIP]
 > You can go to the OUDS wiki also for more details:
 > https://github.com/Orange-OpenSource/ouds-ios/wiki
