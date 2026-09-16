@@ -47,7 +47,8 @@ Maybe you were looking for some particular files or references:
 
 #### 4 - Other topics
 
-* [About versions, releases and builds)(https://github.com/pylapp/miso-ios/wiki/40-%E2%80%90-About-versions,-releases-and-builds)
+* [About versions, releases and builds](https://github.com/pylapp/miso-ios/wiki/40-%E2%80%90-About-versions,-releases-and-builds)
+* [Extract commit figures](https://github.com/pylapp/miso-ios/wiki/41-%E2%80%90-Extract-commits-figures)
 
 > [!TIP]
 > You can go to the OUDS wiki also for more details:
