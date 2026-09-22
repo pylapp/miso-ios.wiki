@@ -108,25 +108,25 @@ Below is an example of what should be a merge commit in `main` branch for a rele
 Version 1.0.0 (#666) // [DO NOT ADD THIS COMMENT] <--- Commit title, #113 is PR nummber, GitHub suggests it
 
 // [DO NOT ADD THIS LINE] Below is commit body, keep an empty line, precise below the OUDS stack version
-Synced with OUDs v3.0.0
+Synced with OUDS v3.0.0
 
 See below the full CHANGELOG details.
 
 // [DO NOT ADD THIS LINE] Keep also an empty line above
 // [DO NOT ADD THIS LINE] And copy/paste changelog without #
 Added:
-- [Tests] Add UI regression tests using snapshot comparisons with *swift-snapshot-testing* tool ([#78](#78))
-- [DesignToolbox] Display fake components for elevation rendering tests
+- Add UI regression tests using snapshot comparisons with *swift-snapshot-testing* tool (Orange-OpenSource/ouds-ios#78)
+- Display fake components for elevation rendering tests
 
 Changed:
-- [Library] Split raws, semantics and components tokens definitions and also values, composites and type aliases
-- [DesignToolbox] Improve Fastlane alpha build notifications
+- Split raws, semantics and components tokens definitions and also values, composites and type aliases
+- Improve Fastlane alpha build notifications
 
 Removed:
-- [Library] Remove Z Index tokens for elevations ([#109](#109))
+- Remove Z Index tokens for elevations  (Orange-OpenSource/ouds-ios#109)
 
 Fixed:
-- [Library] Fix some typos in documentation ([#89](#89))
+-Fix some typos in documentation (pylapp/miso-ios#42)
 
 // [DO NOT ADD THIS LINE] Add in co authors anyone working on the commits being merged, add the ones who contributed (copy-paste if too lazy, use the ones you need)
 Co-authored-by: Pierre-Yves Lapersonne <pierreyves.lapersonne@orange.com>
