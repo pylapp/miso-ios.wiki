@@ -50,6 +50,11 @@ Maybe you were looking for some particular files or references:
 * [About versions, releases and builds](https://github.com/pylapp/miso-ios/wiki/40-%E2%80%90-About-versions,-releases-and-builds)
 * [Extract commit figures](https://github.com/pylapp/miso-ios/wiki/41-%E2%80%90-Extract-commits-figures)
 
+#### 5 - OUDS and MISO
+
+* [51 ‐ Not picked from OUDS](https://github.com/pylapp/miso-ios/wiki/51-%E2%80%90-Not-picked-from-OUDS)
+* [52 ‐ MISO and OUDS versions](https://github.com/pylapp/miso-ios/wiki/52-%E2%80%90-MISO--and-OUDS-versions)
+
 > [!TIP]
 > You can go to the OUDS wiki also for more details:
 > https://github.com/Orange-OpenSource/ouds-ios/wiki
