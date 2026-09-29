@@ -52,8 +52,8 @@ Maybe you were looking for some particular files or references:
 
 #### 5 - OUDS and MISO
 
-* [51 ‐ Not picked from OUDS](https://github.com/pylapp/miso-ios/wiki/51-%E2%80%90-Not-picked-from-OUDS)
-* [52 ‐ MISO and OUDS versions](https://github.com/pylapp/miso-ios/wiki/52-%E2%80%90-MISO--and-OUDS-versions)
+* [Not picked from OUDS](https://github.com/pylapp/miso-ios/wiki/51-%E2%80%90-Not-picked-from-OUDS)
+* [MISO and OUDS versions](https://github.com/pylapp/miso-ios/wiki/52-%E2%80%90-MISO--and-OUDS-versions)
 
 > [!TIP]
 > You can go to the OUDS wiki also for more details:
