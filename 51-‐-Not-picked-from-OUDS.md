@@ -3,9 +3,9 @@ Here are the list of increments / commits from OUDS side not retrieved from MISO
 # OUDS iOS Swift Package
 
 Commit: 
-**feat: add  white label theme** (0f78149f2811246d9c831ac808d62c97699dc38a)
+- **feat: add  white label theme** (0f78149f2811246d9c831ac808d62c97699dc38a)
 Reason: 
-Not interested
+- Not interested
 
 Commit: 
 - **ci: add script to generate OUDSSwiftUIOrangeSosh XCFramework and update codebase to make it possible** (dccea794b1ddff7e2f926d136cc4d3b178ecb61f)
