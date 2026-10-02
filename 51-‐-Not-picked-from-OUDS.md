@@ -2,6 +2,12 @@ Here are the list of increments / commits from OUDS side not retrieved from MISO
 
 # OUDS iOS Swift Package
 
+Commit: **fix: unselected indicator color for radio component with Sosh theme** (7dda82f67bcc19e80ef6a91592cfb5f7600abd38)
+
+Reason: Not interested
+
+----
+
 Commit: **feat: add  white label theme** (0f78149f2811246d9c831ac808d62c97699dc38a)
 
 Reason: Not interested
