@@ -3,3 +3,4 @@ Here is a table showing the versions of OUDS embeded more or less in MISO (which
 | OUDS Swift Package  | MISO Swift Package |
 |---------------------|--------------------|
 |        3.0.0        |       1.0.0        |
+|        3.1.0        |     >  1.1.0       |
