@@ -138,7 +138,7 @@ Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
 
 You can also [look inside this commit](https://github.com/Orange-OpenSource/ouds-ios/commit/5ce9b68aa03304fef91fc45ef43a379b4f22f98b) for example.
 
-## About documentation
+### About documentation
 
 The documentation tool in use is [Swift DocC](https://www.swift.org/documentation/docc/) ; we use the [swift-docc-plugin](https://github.com/swiftlang/swift-docc-plugin) to produce documentation from the codebase and generate HTML assets for static websites.
 Of course the doccarchives can be created from Xcode.
@@ -158,12 +158,12 @@ Thus, the online version of the documentation is for the last release, and each 
 > When the documentation has been updated (i.e. repository update and live on GitHub Pages), create a release for the documentation.
 > Just define a tag and a release title with the same tag as the package (i.e. X.Y.Z)
 
-## Update wiki
+### Update wiki
 
 Some pages of [the wiki](https://github.com/pylapp/miso-ios/wiki) may need to be updated
 When the wiki is updated, create a tag on it.
 
-## Build XCFramework object
+### Build XCFramework object
 
 Some users need, instead of the source code exposed through the repository with Swift Package Manager, an XCFramework.
 Run the command line below:
@@ -175,7 +175,7 @@ Run the command line below:
 It will generate in the _dist_ folder the XCFramework object, its SHA256 checksum and a readme.
 Compress all these elements into one *MISOSwiftUI-X.Y.Z-XCFramework.zip* archive. It must be added in the release and given to the users.
 
-### Publish release to GitHub
+## Publish release to GitHub
 
 > [!CAUTION]
 > Prefer creating a tag locally to cryptographically sign it (if you used for example GPG).
