@@ -160,7 +160,7 @@ Thus, the online version of the documentation is for the last release, and each 
 
 ### Update wiki
 
-Some pages of [the wiki](https://github.com/pylapp/miso-ios/wiki) may need to be updated
+Some pages of [the wiki](https://github.com/pylapp/miso-ios/wiki) may need to be updated.
 When the wiki is updated, create a tag on it.
 
 ### Build XCFramework object
