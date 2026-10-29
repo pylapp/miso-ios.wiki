@@ -89,6 +89,8 @@ bundle exec fastlane update_sbom
 >[!IMPORTANT]
 > Keeping up-to-date the SBOM and check for vulnerabilities is important for both software quality, users trust and legal obligations like the *Cyber Resilience Act* or *NIS2*.
 
+Keep the SBOM somewhere so as to add it in release artifacts in the end.
+
 - Verify the changes mentioned above, then commit and push.
 
 - Create a new pull request named `Prepare release X.Y.Z` on GitHub to merge your branch into `develop`.
@@ -117,6 +119,14 @@ In the _merge commit_ message add the changelog, the authors and the details. Th
 
 > [!NOTE]
 > **Release tags** (i.e. x.y.z) must be done on main branch
+
+- Sign the SBOM
+
+```shell
+gpg --armor --detach-sign SBOM.json
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign SBOM.json
+```
 
 - Go to [GitHub Releases](https://github.com/pylapp/miso-ios-demo/releases).
 
