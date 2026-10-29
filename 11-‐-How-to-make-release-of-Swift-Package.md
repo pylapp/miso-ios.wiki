@@ -9,6 +9,7 @@ Here are all the steps to follow when releasing a new version of MISO iOS.
   * [Publish release to GitHub](#publish-release-to-github)
 - [About documentation](#about-documentation)
 - [Update wiki](#update-wiki)
+- [Build XCFramework object](#build-xcframework-object)
 - [Prepare Next Release](#prepare-next-release)
 
 ## Make earlier release (alpha, beta, release candidate)
@@ -83,6 +84,8 @@ The actions to do are:
 > [!IMPORTANT]
 > Keeping up-to-date the SBOM and check for vulnerabilities is important for both software quality, users trust and legal obligations like the Cyber Resilience Act or NIS2.
 
+Keep the SBOM somewhere so as to add it in release artifacts in the end.
+
 - Verify the changes mentioned above, then commit and push.
 
 - Create a new pull request named `Prepare release X.Y.Z` on GitHub to merge your branch into `develop`.
@@ -155,6 +158,23 @@ Thus, the online version of the documentation is for the last release, and each 
 > When the documentation has been updated (i.e. repository update and live on GitHub Pages), create a release for the documentation.
 > Just define a tag and a release title with the same tag as the package (i.e. X.Y.Z)
 
+## Update wiki
+
+Some pages of [the wiki](https://github.com/pylapp/miso-ios/wiki) may need to be updated
+When the wiki is updated, create a tag on it.
+
+## Build XCFramework object
+
+Some users need, instead of the source code exposed through the repository with Swift Package Manager, an XCFramework.
+Run the command line below:
+
+```bash
+./scripts/build-xcframework.sh X.Y.Z
+```
+
+It will generate in the _dist_ folder the XCFramework object, its SHA256 checksum and a readme.
+Compress all these elements into one *MISOSwiftUI-X.Y.Z-XCFramework.zip* archive. It must be added in the release and given to the users.
+
 ### Publish release to GitHub
 
 > [!CAUTION]
@@ -168,7 +188,7 @@ Thus, the online version of the documentation is for the last release, and each 
 
 - Define the ZIP archive of the documentation by compressing all doccarchives files into one ZIP, and add it in artifact. The doccarchives to compress must be exported from the Xcode pane after documentation build. Name the archive *miso-doccarchive.zip*.
 
-- (optional but recommended) Sign the archive with GPG to get the miso-doccarchive.zip.asc file
+- Sign the archive with GPG to get the miso-doccarchive.zip.asc file
 
 ```shell
 gpg --armor --detach-sign miso-doccarchive.zip
@@ -178,7 +198,7 @@ gpg --armor --detach-sign miso-doccarchive.zip
 
 - Clone the [wiki](https://github.com/pylapp/miso-ios/wiki) (available at https://github.com/pylapp/miso-ios.wiki.git), compress its content as ZIP, rename to *miso-ios.wiki.zip*
 
-- (optional but recommended) Sign the archive with GPG to get the miso-ios.wiki.zip.asc file
+- Sign the archive with GPG to get the miso-ios.wiki.zip.asc file
 
 ```shell
 gpg --armor --detach-sign miso-ios.wiki.zip
@@ -186,7 +206,23 @@ gpg --armor --detach-sign miso-ios.wiki.zip
 # gpg --local-user KEY_ID --armor --detach-sign miso-ios.wiki.zip
 ```
 
-- From previous release get wiki assets first, then sign it like wiki archive (optional but recommended)
+- From previous release get wiki assets first, then sign it like wiki archive
+
+- With the XCFramework ZIP archive created previously (containing global .xcframework, its SHA256 checksum and Markdown info file), sign it.
+
+```shell
+gpg --armor --detach-sign MISOSwiftUI-X.Y.Z-XCFramework.zip
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign MISOSwiftUI-X.Y.Z-XCFramework.zip
+```
+
+- Same thing for the SBOM
+
+```shell
+gpg --armor --detach-sign SBOM.json
+# Or if you have several keys, choose the one you need
+# gpg --local-user KEY_ID --armor --detach-sign SBOM.json
+```
 
 - Go to [GitHub Releases](https://github.com/pylapp/miso-ios/releases).
 
